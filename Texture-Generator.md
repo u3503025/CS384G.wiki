@@ -6,7 +6,19 @@ We will not dive into the technical details of Perlin noise since the underlying
 
 # Marble Texture: An Example of a Solid Texture
 
+A good application for Perlin noise is to generate the marble texture. We observe that marble texture usually consists of heterogeneous layers. The intuitive thought would be to first generate some "layers" on the background and then add "turbulence" based on Perlin noise to simulate the texture properties of marble.
 
+To generate the unperturbed layers, we can simply model is by a color-filtered sine wave:
+
+    def function unperturbed_marble (vec2d position)
+      x = position[0]
+      return color * sin(x)
+
+The result of "unperturbed" marble is shown in Figure 1.
+
+![Unperturbed Marble](https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_no_turbulence.bmp)
+ 
+ _Figure 1: The rendering result for "unperturbed" marble_ 
 
 # Other Examples
 
