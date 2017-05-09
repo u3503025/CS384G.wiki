@@ -16,10 +16,31 @@ To generate the unperturbed layers, we can simply model is by a color-filtered s
 
 The result of "unperturbed" marble is shown in Figure 1.
 
-![Unperturbed Marble](https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_no_turbulence.bmp | width = "100")
+<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_no_turbulence.bmp" width="250">
  
  _Figure 1: The rendering result for "unperturbed" marble_ 
 
+This is definitely not the resulting marble texture we desire. To better simulate the marble, we have to add turbulence to those stripes. Therefore we define the turbulence function:
+
+    def turbulence (vec2d position, float pixelSize)
+      x = 0.0, scale = pixelSize
+      while (scale > 1.0) {
+        x += abs (PerlinNoise2d(pos / scale) * scale)
+        scale /= 2
+      }
+      return x
+
+To add this turbulence to the original function, we have:
+    x = sin((pos[1] + turbulencePower * turbulence(pos, pixelSize)) * freq * PI);
+
+By changing the parameter of `turbulencePower` and `freq` we can adjust the level of turbulence and the density of those stripes. Here we fix the `freq` parameter and increase the level of turbulence and we have the results in Figure 2.
+
+<caption align="bottom">{{ include.description }}</caption>
+<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_1_turbulence.bmp" width = "250">
+https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_2_turbulence.bmp
+https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_3_turbulence.bmp
+https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_4_turbulence.bmp
+https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_5_turbulence.bmp
 # Other Examples
 
 ## Cloud
