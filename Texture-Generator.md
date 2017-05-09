@@ -35,14 +35,24 @@ To add this turbulence to the original function, we have:
 
 By changing the parameter of `turbulencePower` and `freq` we can adjust the level of turbulence and the density of those stripes. Here we fix the `freq` parameter and increase the level of turbulence and we have the results in Figure 2.
 
-<caption align="bottom">{{ include.description }}</caption>
-<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_1_turbulence.bmp" width = "250">
-https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_2_turbulence.bmp
-https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_3_turbulence.bmp
-https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_4_turbulence.bmp
-https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_5_turbulence.bmp
+
+|<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_1_turbulence.bmp" width = "250">|<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_2_turbulence.bmp" width="250">|<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_3_turbulence.bmp" width = "250">|<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_5_turbulence.bmp" width = "250">|
+|:---:|:---:|:---:|:---:|
+|`turbulencePower=1`|`turbulencePower=2`|`turbulencePower=4`|`turbulencePower=8`|
+
+
+_Figure 2: The rendering result for different levels of turbulence_
+
+As we can see, setting `turbulencePower` as 4 can generate the most realistic marble texture, at least from our point of view. We can apply map this texture to the dragon and we can get a fine looking of a realistic marble dragon.
+
+<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_dragon.bmp" width = "250">
+
+_Figure 3: Marble Dragon_
+
 # Other Examples
 
 ## Cloud
+
+Once we have 
 
 ## Fire
