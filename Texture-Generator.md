@@ -16,7 +16,7 @@ To generate the unperturbed layers, we can simply model is by a color-filtered s
 
 The result of "unperturbed" marble is shown in Figure 1.
 
-![Unperturbed Marble](https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_no_turbulence.bmp = 250 x 250)
+![Unperturbed Marble](https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_no_turbulence.bmp | width = "100")
  
  _Figure 1: The rendering result for "unperturbed" marble_ 
 
