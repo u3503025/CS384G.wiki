@@ -53,6 +53,18 @@ _Figure 3: Marble Dragon_
 
 ## Cloud
 
-Once we have 
+Once we have the noise function, we have the key to many other fabulous visual effects. For instance, in HSL color, we can fix the hue to be the color blue and saturation to a certain scale, then adjust the lightness with Perlin noise so the final result varies from light blue to white. Now we can have the visual effect of cloud in the sky. We map this cloud texture to a sphere which is shown in Figure 4.
+
+<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/sphere_cloud.bmp" width = "250">
+
+_Figure 4: Cloud on a Sphere_
 
 ## Fire
+
+Another more realistic visual effect is fire. This one is similar with the marble texture. To generate marble texture, we generate the color stripes by the `sin` function. Here, instead of stripes, we generate dots, which means that the value inside the `sin` function contain both x dimension and y dimension. Then we add turbulence to these dots and apply the result to the hue value in HSL to make it vary from bright yellow to red.
+
+A fire ball makes more sense now.
+
+<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/fire_ball.bmp" width = "250">
+
+_Figure 5: Fire Ball_
