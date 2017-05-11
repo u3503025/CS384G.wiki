@@ -45,9 +45,9 @@ _Figure 2: The rendering result for different levels of turbulence_
 
 As we can see, setting `turbulencePower` as 4 can generate the most realistic marble texture, at least from our point of view. We can apply map this texture to the sphere which simulates the visual result of a marble ball.
 
-<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_dragon.bmp" width = "250">
+<img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_ball.bmp" width = "250">
 
-_Figure 3: Marble Dragon_
+_Figure 3: Marble Ball_
 
 # Other Examples
 
