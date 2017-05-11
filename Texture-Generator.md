@@ -43,7 +43,7 @@ By changing the parameter of `turbulencePower` and `freq` we can adjust the leve
 
 _Figure 2: The rendering result for different levels of turbulence_
 
-As we can see, setting `turbulencePower` as 4 can generate the most realistic marble texture, at least from our point of view. We can apply map this texture to the dragon and we can get a fine looking of a realistic marble dragon.
+As we can see, setting `turbulencePower` as 4 can generate the most realistic marble texture, at least from our point of view. We can apply map this texture to the sphere which simulates the visual result of a marble ball.
 
 <img src="https://github.com/u3503025/CS384G/blob/master/384P1/texture_mapping/marble_dragon.bmp" width = "250">
 
