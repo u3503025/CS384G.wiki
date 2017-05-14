@@ -6,7 +6,7 @@ Below is the coordinate system used in Ward' s BRDF. This system specifies a set
 
 Below is the approximation of Ward's BRDF that we implemented.
 
-
+![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/coordinates1.png)
 
 
 # Illustrative Examples
