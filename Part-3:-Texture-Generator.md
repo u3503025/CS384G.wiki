@@ -61,7 +61,7 @@ _Figure 4: Cloud on a Sphere_
 
 ## Fire
 
-Another more realistic visual effect is fire. This one is similar with the marble texture. To generate marble texture, we generate the color stripes by the `sin` function. Here, instead of stripes, we generate dots, which means that the value inside the `sin` function contain both x dimension and y dimension. Then we add turbulence to these dots and apply the result to the hue value in HSL to make it vary from bright yellow to red.
+Another more realistic visual effect is fire. This one is similar to the marble texture. To generate marble texture, we generate the color stripes by the `sin` function. Here, instead of stripes, we generate dots, which means that the value inside the `sin` function contain both x dimension and y dimension. Then we add turbulence to these dots and apply the result to the hue value in HSL to make it vary from bright yellow to red.
 
 A fire ball makes more sense now.
 
