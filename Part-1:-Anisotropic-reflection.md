@@ -34,4 +34,4 @@ Phong's model:
 
 
 
-As can be observed in the examples above, our implementation of Ward's model can better simulate the material property of metals and hence looks more realistic.
+As can be observed in the examples above, our implementation of Ward's model can better simulate the material property of metals and hence appears more realistic.
