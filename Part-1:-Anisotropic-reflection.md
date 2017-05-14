@@ -31,3 +31,7 @@ Our implementation(Ward's model):
 Phong's model:
 
 ![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/Phong_rolledBrass)
+
+
+
+As can be observed in the examples above, our implementation of Ward's model can better simulate the material property of metals and hence looks more realistic.
