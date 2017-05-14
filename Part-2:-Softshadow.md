@@ -20,7 +20,7 @@ This is the same scene rendered using the Layered Attenuation Maps method to app
 
 
 # Discussion
-This method has a few advantages. First of all, it induces little time cost at rendering and is independent of the scene structure complexity, thus allowing interactive rendering rate. Also, since area lights are far away from the scene being rendered in most cases, the depth and visibility of the same point in the scene changes very little between neighboring light samples. Hence the size of layered attenuation map grows less than linearly with the number of light samples in practice. 
+This method has two major advantages. First of all, it induces little time cost at rendering and is independent of the scene structure complexity, thus allowing interactive rendering rate. Also, since area lights are far away from the scene being rendered in most cases, the depth and visibility of the same point in the scene changes very little between neighboring light samples. Hence the size of layered attenuation map grows less than linearly with the number of light samples in practice. 
 
 One disadvantage of this method is that the same sample of lights are used for all the rendering, which can lead to aliasing effect. 
 
