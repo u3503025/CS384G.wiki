@@ -13,3 +13,8 @@ Below is the approximation of Ward's BRDF from Ward's paper that we implemented.
 
 # Illustrative Examples
 We present two examples of Ward's model, simulating Brushed Aluminum surface and Rolled Brass surface respectively. We also show the results rendered using Phong's BRDF for comparison.
+
+## Brushed Aluminum
+
+
+## Rolled Brass
