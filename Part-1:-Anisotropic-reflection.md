@@ -24,3 +24,10 @@ Phong's model:
 ![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/Phong_BrushedAluminum)
 
 ## Rolled Brass
+Our implementation(Ward's model):
+
+![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/RolledBrass)
+
+Phong's model:
+
+![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/Phong_rolledBrass
