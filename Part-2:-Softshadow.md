@@ -7,7 +7,7 @@ When the scene is loaded, we sample a set of point light from the area lights(us
 We initialize the layer map at a pixel to be empty. For each depth, if it already exists in the map(with tolerance to small error), we increment its count, otherwise we add it to the map with a count of one. 
 
 ## Rendering
-When rendering a scene, we run raytracing as normal to obtain a color for every pixel. After raytracing has been completed, for each pixel, we warp it onto the view from the center of area's light just like before. Then we count the ratio of depths at this pixel's layer map that matches the depth returned from raytracing, and multiply the color with this ratio to obtain the final color.
+When rendering a scene, we run raytracing as normal to obtain a color for every pixel. After raytracing has been completed, for each pixel, we warp it onto the view from the center of area lights just like before. Then we count the ratio of depths at this pixel's layer map that matches the depth returned from raytracing, and multiply the color with this ratio to obtain the final color.
 
 # Illustrative Examples
 Below is a picture rendered with a single point light.
