@@ -16,9 +16,9 @@ We present two examples of Ward's model, simulating Brushed Aluminum surface and
 
 ## Brushed Aluminum
 Our implementation(Ward's model):
-![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/BrushedAluminum.png)
+![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/BrushedAluminum)
 
 Phong's model:
-![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/Phong_BrushedAluminum.png)
+![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/Phong_BrushedAluminum)
 
 ## Rolled Brass
