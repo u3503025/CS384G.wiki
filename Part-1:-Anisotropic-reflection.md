@@ -8,6 +8,7 @@ Below is the coordinate system included in Ward' s paper. This system specifies 
 ![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/coordinates2.png)
 
 Below is the approximation of Ward's BRDF from Ward's paper that we implemented.
+
 ![](https://github.com/u3503025/CS384G/blob/master/384P1/artifact_folder/BRDF.png)
 
 # Illustrative Examples
