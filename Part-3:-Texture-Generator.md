@@ -31,7 +31,7 @@ This is definitely not the resulting marble texture we desire. To better simulat
       return x
 
 To add this turbulence to the original function, we have:
-    `x = sin((pos[1] + turbulencePower * turbulence(pos, pixelSize)) * freq * PI)`;
+    `x = sin((pos[1] + turbulencePower * turbulence(pos, pixelSize)) * freq * PI)`.
 
 By changing the parameter of `turbulencePower` and `freq` we can adjust the level of turbulence and the density of those stripes. Here we fix the `freq` parameter and increase the level of turbulence and we have the results in Figure 2.
 
